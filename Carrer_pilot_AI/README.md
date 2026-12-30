@@ -36,7 +36,7 @@ User Interface → Streamlit → Application Modules → Gemini LLM / RAG / Tool
 1. Clone the repository.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/CareerPilot_AI.git
+git clone https://github.com/https://github.com/PolisettyVARSHINI-123/CareerPilot_AI.git
 cd CareerPilot_AI
 ```
 
