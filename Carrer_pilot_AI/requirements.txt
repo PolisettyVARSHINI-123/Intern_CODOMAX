@@ -1,0 +1,8 @@
+streamlit
+google-genai>=2.29,<3
+python-dotenv
+pypdf
+chromadb
+sentence-transformers
+ddgs
+pytest
