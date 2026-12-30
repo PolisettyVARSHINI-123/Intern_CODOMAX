@@ -1,0 +1,23 @@
+# Core framework (versions tested; see README for upgrade notes)
+langchain>=1.0,<2.0
+langchain-core>=1.0,<2.0
+langchain-classic>=1.0,<2.0
+langchain-community>=0.4,<0.5
+langchain-text-splitters>=1.0,<2.0
+langchain-experimental>=0.4,<0.5
+
+# Gemini LLM + embeddings
+langchain-google-genai>=4.0,<5.0
+
+# Vector store
+langchain-chroma>=1.0,<2.0
+chromadb>=1.0
+
+# Loaders, tokenizer, keyword search, env handling
+pypdf>=5.0
+tiktoken>=0.8
+rank-bm25>=0.2.2
+python-dotenv>=1.0
+
+# OPTIONAL: only needed for local cross-encoder reranking (downloads a model on first run)
+# sentence-transformers>=3.0
